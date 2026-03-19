@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CreativeSpark - Graphic Designing</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="images/logo.jpg" alt="CreativeSpark Logo" class="logo-image">
+                <div>Creative<span>SPARK</span></div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#packages">Packages</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-logo">
+                    <img src="images/logo.jpg" alt="CreativeSpark Logo">
+                </div>
+                <h2>Creative<span>SPARK</span><br>Graphic Designing</h2>
+                <p class="tagline">Your Vision, Our Reality</p>
+                <p class="subtitle">Bringing your ideas to life with professional creativity and tuition/business
+                    artworks.</p>
+                <a href="#packages" class="btn">View Packages</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages">
+        <div class="container">
+            <h2 class="section-title">Our Packages</h2>
+            <p class="section-subtitle">Choose the perfect plan for your social media presence.</p>
+            <div class="packages-grid">
+                <!-- Basic Package -->
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>BASIC</h3>
+                    </div>
+                    <div class="package-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Platform - Social Media</li>
+                            <li><i class="fas fa-check"></i> Post - 02</li>
+                            <li><i class="fas fa-check"></i> Quotes Post - 05</li>
+                            <li><i class="fas fa-check"></i> Offer - Included</li>
+                            <li><i class="fas fa-check"></i> Unlimited Revision</li>
+                        </ul>
+                        <div class="price">Rs.1000</div>
+                        <button class="btn-package" onclick="openWhatsAppPopup('BASIC')">Order Now</button>
+                    </div>
+                </div>
+
+                <!-- Standard Package -->
+                <div class="package-card featured">
+                    <div class="package-header">
+                        <h3>STANDARD</h3>
+                        <span class="badge">POPULAR</span>
+                    </div>
+                    <div class="package-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Platform - Social Media</li>
+                            <li><i class="fas fa-check"></i> Post - 03</li>
+                            <li><i class="fas fa-check"></i> Quotes Post - 10</li>
+                            <li><i class="fas fa-check"></i> Offer - Included</li>
+                            <li><i class="fas fa-check"></i> Unlimited Revision</li>
+                        </ul>
+                        <div class="price">Rs.2000</div>
+                        <button class="btn-package" onclick="openWhatsAppPopup('STANDARD')">Order Now</button>
+                    </div>
+                </div>
+
+                <!-- Pro Package -->
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>PRO</h3>
+                    </div>
+                    <div class="package-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Platform - Social Media</li>
+                            <li><i class="fas fa-check"></i> Post - 04</li>
+                            <li><i class="fas fa-check"></i> Quotes Post - 10</li>
+                            <li><i class="fas fa-check"></i> Offer - Included</li>
+                            <li><i class="fas fa-check"></i> Unlimited Revision</li>
+                        </ul>
+                        <div class="price">Rs.2500</div>
+                        <button class="btn-package" onclick="openWhatsAppPopup('PRO')">Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery Section -->
+    <section id="portfolio" class="portfolio-gallery">
+        <div class="container">
+            <h2 class="section-title">Our Work</h2>
+            <p class="section-subtitle">A showcase of our recent creative projects.</p>
+            <div class="gallery-grid">
+                <!-- Video Portfolio Item -->
+                <div class="gallery-item" onclick="openVideoPreview('video/Video ad 1.m4v', 'Video Advertising')">
+                    <div class="video-thumbnail-container">
+                        <img src="images/video_editing.png" alt="Video Advertising" class="video-thumbnail">
+                        <div class="play-icon"><i class="fas fa-play"></i></div>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h3>Video Advertising</h3>
+                        <p>Engaging video ads for your business</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item"
+                    onclick="openImagePreview('images/Social media post.jpg', 'Social Media Posts')">
+                    <img src="images/Social media post.jpg" alt="Social Media Post Design">
+                    <div class="gallery-overlay">
+                        <h3>Social Media Posts</h3>
+                        <p>Creative designs for Instagram & Facebook</p>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openImagePreview('images/logo design.jpg', 'Logo Design')">
+                    <img src="images/logo design.jpg" alt="Logo Design">
+                    <div class="gallery-overlay">
+                        <h3>Logo Design</h3>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openImagePreview('images/banner design.jpg', 'Banner Design')">
+                    <img src="images/banner design.jpg" alt="Banner Design">
+                    <div class="gallery-overlay">
+                        <h3>Banner Design</h3>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openImagePreview('images/flyer design.jpg', 'Flyer Design')">
+                    <img src="images/flyer design.jpg" alt="Flyer Design">
+                    <div class="gallery-overlay">
+                        <h3>Flyer Design</h3>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openImagePreview('images/bussiness card.jpg', 'Business Cards')">
+                    <img src="images/bussiness card.jpg" alt="Business Card Design">
+                    <div class="gallery-overlay">
+                        <h3>Business Cards</h3>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openImagePreview('images/tute cover design.jpg', 'Tute Covers')">
+                    <img src="images/tute cover design.jpg" alt="Tute Cover Design">
+                    <div class="gallery-overlay">
+                        <h3>Tute Covers</h3>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openImagePreview('images/quote post.jpg', 'Quote Posts')">
+                    <img src="images/quote post.jpg" alt="Quote Post Design">
+                    <div class="gallery-overlay">
+                        <h3>Quote Posts</h3>
+                    </div>
+                </div>
+                <div class="gallery-item"
+                    onclick="openImagePreview('images/youtube thumbnail.jpg', 'Youtube Thumbnails')">
+                    <img src="images/youtube thumbnail.jpg" alt="Youtube Thumbnail Design">
+                    <div class="gallery-overlay">
+                        <h3>Youtube Thumbnails</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Services</h2>
+            <p class="section-subtitle">Comprehensive design solutions for your business.</p>
+            <div class="services-grid">
+                <!-- Video Editing Service -->
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="images/video_editing.png" alt="Video Editing">
+                    </div>
+                    <div class="service-content">
+                        <h3>Video Editing</h3>
+                        <button class="btn-service" onclick="openWhatsAppPopup('Video Editing')">Order Now</button>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="images/tute cover design.jpg" alt="Tute Covers">
+                    </div>
+                    <div class="service-content">
+                        <h3>Tute Covers</h3>
+                        <button class="btn-service" onclick="openWhatsAppPopup('Tute Covers')">Order Now</button>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="images/hand bill.jpg" alt="Hand Bill">
+                    </div>
+                    <div class="service-content">
+                        <h3>Hand Bill</h3>
+                        <button class="btn-service" onclick="openWhatsAppPopup('Hand Bill')">Order Now</button>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="images/banner design.jpg" alt="Banners">
+                    </div>
+                    <div class="service-content">
+                        <h3>Banners</h3>
+                        <button class="btn-service" onclick="openWhatsAppPopup('Banners')">Order Now</button>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="images/flyer design.jpg" alt="Flyers">
+                    </div>
+                    <div class="service-content">
+                        <h3>Flyers</h3>
+                        <button class="btn-service" onclick="openWhatsAppPopup('Flyers')">Order Now</button>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="images/logo design.jpg" alt="Logo Design">
+                    </div>
+                    <div class="service-content">
+                        <h3>Logo Design</h3>
+                        <button class="btn-service" onclick="openWhatsAppPopup('Logo Design')">Order Now</button>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="images/bussiness card.jpg" alt="Business Card / CV">
+                    </div>
+                    <div class="service-content">
+                        <h3>Business Card / CV</h3>
+                        <button class="btn-service" onclick="openWhatsAppPopup('Business Card / CV')">Order Now</button>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="images/product and pkg.jpg" alt="Product Packaging">
+                    </div>
+                    <div class="service-content">
+                        <h3>Product & Packaging</h3>
+                        <button class="btn-service" onclick="openWhatsAppPopup('Product & Packaging')">Order
+                            Now</button>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="images/promotional post.png" alt="Promotional Post">
+                    </div>
+                    <div class="service-content">
+                        <h3>Promotional Post</h3>
+                        <button class="btn-service" onclick="openWhatsAppPopup('Promotional Post')">Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span class="icon">📞</span>
+                    <h3>Phone</h3>
+                    <p><a href="tel:0714541542">071 454 1542</a></p>
+                </div>
+                <div class="contact-item">
+                    <span class="icon">✉️</span>
+                    <h3>Email</h3>
+                    <p><a href="mailto:thilansampath2002@gmail.com">thilansampath2002@gmail.com</a></p>
+                </div>
+                <div class="contact-item">
+                    <span class="icon">💬</span>
+                    <h3>Get in Touch</h3>
+                    <p>Ready to bring your vision to life?</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 CreativeSpark Graphic Designing. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/94714541542" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- WhatsApp Order Popup -->
+    <div id="whatsappPopup" class="popup-overlay">
+        <div class="popup-content">
+            <button class="popup-close" onclick="closeWhatsAppPopup()">&times;</button>
+            <div class="popup-header">
+                <i class="fab fa-whatsapp"></i>
+                <h2>Order via WhatsApp</h2>
+            </div>
+            <div class="popup-body">
+                <p>You're about to order: <strong id="selectedService"></strong></p>
+                <p>Click below to continue on WhatsApp</p>
+                <a id="whatsappLink" href="#" target="_blank" class="btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> Continue
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image/Video Preview Modal -->
+    <div id="imagePreviewModal" class="image-modal">
+        <span class="image-modal-close" onclick="closeImagePreview()">&times;</span>
+        <div class="modal-media-container" style="display: flex; justify-content: center; width: 100%;">
+            <img class="image-modal-content" id="previewImage">
+            <video class="image-modal-content" id="previewVideo" controls
+                style="display:none; max-height: 80vh;"></video>
+        </div>
+        <div class="image-modal-caption" id="imageCaption"></div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Function to open WhatsApp Popup
+            window.openWhatsAppPopup = function (service) {
+                const popup = document.getElementById('whatsappPopup');
+                const selectedService = document.getElementById('selectedService');
+                const whatsappLink = document.getElementById('whatsappLink');
+
+                if (!popup || !selectedService || !whatsappLink) {
+                    console.error('Popup elements not found');
+                    return;
+                }
+
+                selectedService.textContent = service;
+
+                const phoneNumber = '94714541542';
+                const message = `Hi CreativeSpark! I'm interested in ordering the *${service}* package.`;
+                const encodedMessage = encodeURIComponent(message);
+
+                whatsappLink.href = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+
+                popup.style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+            }
+
+            // Function to close WhatsApp Popup
+            window.closeWhatsAppPopup = function () {
+                const popup = document.getElementById('whatsappPopup');
+                if (popup) {
+                    popup.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                }
+            }
+
+            // Function to open Image Preview
+            window.openImagePreview = function (imageSrc, title) {
+                const modal = document.getElementById('imagePreviewModal');
+                const img = document.getElementById('previewImage');
+                const video = document.getElementById('previewVideo');
+                const caption = document.getElementById('imageCaption');
+
+                if (!modal || !img || !caption) {
+                    console.error('Image modal elements not found');
+                    return;
+                }
+
+                img.style.display = 'block';
+                if (video) {
+                    video.style.display = 'none';
+                    video.pause();
+                }
+
+                modal.style.display = 'flex';
+                img.src = imageSrc;
+                caption.textContent = title;
+                document.body.style.overflow = 'hidden';
+            }
+
+            // Function to open Video Preview
+            window.openVideoPreview = function (videoSrc, title) {
+                const modal = document.getElementById('imagePreviewModal');
+                const img = document.getElementById('previewImage');
+                const video = document.getElementById('previewVideo');
+                const caption = document.getElementById('imageCaption');
+
+                if (!modal || !video || !caption) {
+                    console.error('Modal elements not found for video');
+                    return;
+                }
+
+                img.style.display = 'none';
+                video.style.display = 'block';
+
+                modal.style.display = 'flex';
+                video.src = videoSrc;
+                caption.textContent = title;
+                document.body.style.overflow = 'hidden';
+                video.play();
+            }
+
+            // Function to close Image/Video Preview
+            window.closeImagePreview = function () {
+                const modal = document.getElementById('imagePreviewModal');
+                const video = document.getElementById('previewVideo');
+                if (modal) {
+                    modal.style.display = 'none';
+                    document.body.style.overflow = 'auto';
+                }
+                if (video) {
+                    video.pause();
+                    video.currentTime = 0;
+                }
+            }
+
+            // Close modals when clicking outside
+            window.addEventListener('click', function (event) {
+                const popup = document.getElementById('whatsappPopup');
+                const modal = document.getElementById('imagePreviewModal');
+
+                if (event.target === popup) {
+                    closeWhatsAppPopup();
+                }
+                if (event.target === modal) {
+                    closeImagePreview();
+                }
+            });
+
+            // Close with Escape key
+            document.addEventListener('keydown', function (event) {
+                if (event.key === 'Escape') {
+                    closeWhatsAppPopup();
+                    closeImagePreview();
+                }
+            });
+
+            // Smooth scroll for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        e.preventDefault(); // Prevent default only if target exists
+
+                        // Adjust for sticky header
+                        const headerOffset = 80;
+                        const elementPosition = targetElement.getBoundingClientRect().top;
+                        const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                        window.scrollTo({
+                            top: offsetPosition,
+                            behavior: "smooth"
+                        });
+                    }
+                });
+            });
+
+            console.log('Portfolio scripts loaded successfully');
+        });
+    </script>
+</body>
+
+</html>
